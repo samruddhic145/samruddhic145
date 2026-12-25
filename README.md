@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Samruddhi Chavan 👋
 
-<!--
-**samruddhic145/samruddhic145** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Java Developer | Software Developer
 
-Here are some ideas to get you started:
+I'm a BBA Computer Applications graduate passionate about software development and building real-world applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently improving my Java and Spring Boot skills.
+- 💻 Interested in Java Backend Development.
+- 🚀 Developed an Online Banking Management System.
+- 🎯 Looking for Java Developer / Java Developer Trainee opportunities.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java
+- **Backend:** Spring Boot, JDBC, JPA, Hibernate
+- **Database:** MySQL
+- **Frontend:** React.js, HTML, CSS, JavaScript
+- **Tools:** Eclipse, VS Code, Postman, Git, GitHub
+- **Concepts:** OOP, REST APIs, SQL
+
+### 🚀 My Projects
+
+**Online Banking Management System**
+
+- Developed using Java, Spring Boot and React.js.
+- MySQL database integration.
+- User registration and login.
+- Deposit and withdrawal functionality.
+- Transaction history.
+- JWT-based authentication and role-based access.
+
+### 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/samruddhi-chavan
+- Email: samruddhic145@gmail.com
+
+---
+
+⭐ Thank you for visiting my GitHub profile!
